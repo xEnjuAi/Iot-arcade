@@ -1,0 +1,202 @@
+[
+  {
+    "question": "Who is known as the Father of Computers?",
+    "choices": [
+      "Bill Gates",
+      "Charles Babbage",
+      "Steve Jobs",
+      "Alan Turing"
+    ],
+    "correct": "B"
+  },
+  {
+    "question": "Which component is considered the brain of the computer?",
+    "choices": [
+      "RAM",
+      "GPU",
+      "CPU",
+      "SSD"
+    ],
+    "correct": "C"
+  },
+  {
+    "question": "Which component is responsible for rendering graphics?",
+    "choices": [
+      "GPU",
+      "PSU",
+      "RAM",
+      "HDD"
+    ],
+    "correct": "A"
+  },
+  {
+    "question": "What does IBM stand for?",
+    "choices": [
+      "International Business Machines",
+      "Internet Based Management",
+      "Integrated Binary Machine",
+      "International Board of Memory"
+    ],
+    "correct": "A"
+  },
+  {
+    "question": "What does HCI stand for?",
+    "choices": [
+      "Human Computer Interaction",
+      "Hardware Computer Integration",
+      "High Computing Interface",
+      "Human Communication Internet"
+    ],
+    "correct": "A"
+  },
+  {
+    "question": "What does MHz measure?",
+    "choices": [
+      "Storage capacity",
+      "Frequency",
+      "Screen resolution",
+      "File size"
+    ],
+    "correct": "B"
+  },
+  {
+    "question": "What does HTML stand for?",
+    "choices": [
+      "HyperText Markup Language",
+      "HighText Machine Language",
+      "Hyper Transfer Main Language",
+      "Home Tool Markup Language"
+    ],
+    "correct": "A"
+  },
+  {
+    "question": "What was the name of the first general-purpose electronic digital computer?",
+    "choices": [
+      "ENIAC",
+      "UNIVAC",
+      "IBM PC",
+      "Apple I"
+    ],
+    "correct": "A"
+  },
+  {
+    "question": "Which type of memory temporarily stores data while programs are running?",
+    "choices": [
+      "ROM",
+      "SSD",
+      "RAM",
+      "HDD"
+    ],
+    "correct": "C"
+  },
+  {
+    "question": "What does BIOS stand for?",
+    "choices": [
+      "Basic Input/Output System",
+      "Binary Internal Operating Software",
+      "Basic Internet Operating System",
+      "Built-in Input Online Service"
+    ],
+    "correct": "A"
+  },
+  {
+    "question": "In Python, which symbol is used to write comments?",
+    "choices": [
+      "//",
+      "<!-- -->",
+      "#",
+      "/* */"
+    ],
+    "correct": "C"
+  },
+  {
+    "question": "Which Python function is used to display output?",
+    "choices": [
+      "input()",
+      "print()",
+      "display()",
+      "output()"
+    ],
+    "correct": "B"
+  },
+  {
+    "question": "What is the main purpose of CSS?",
+    "choices": [
+      "Store website data",
+      "Style and design web pages",
+      "Create databases",
+      "Manage servers"
+    ],
+    "correct": "B"
+  },
+  {
+    "question": "Which HTML tag is used to create a hyperlink?",
+    "choices": [
+      "<link>",
+      "<a>",
+      "<href>",
+      "<url>"
+    ],
+    "correct": "B"
+  },
+  {
+    "question": "Who developed the theoretical concept of the Turing Machine?",
+    "choices": [
+      "Charles Babbage",
+      "Alan Turing",
+      "John von Neumann",
+      "Dennis Ritchie"
+    ],
+    "correct": "B"
+  },
+  {
+    "question": "Which component connects the CPU, RAM, GPU, and other hardware?",
+    "choices": [
+      "Power Supply",
+      "Motherboard",
+      "SSD",
+      "Cooling Fan"
+    ],
+    "correct": "B"
+  },
+  {
+    "question": "What is the purpose of an API in software development?",
+    "choices": [
+      "Connect physical computer components",
+      "Allow different software systems to communicate",
+      "Increase CPU clock speed",
+      "Store operating system files"
+    ],
+    "correct": "B"
+  },
+  {
+    "question": "In Python, what is the output of print(type(10.5))?",
+    "choices": [
+      "<class 'int'>",
+      "<class 'float'>",
+      "<class 'str'>",
+      "<class 'bool'>"
+    ],
+    "correct": "B"
+  },
+  {
+    "question": "What will this Python code output? x = [1, 2, 3]; print(x[1])",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "Error"
+    ],
+    "correct": "B"
+  },
+  {
+    "question": "In CSS, which property controls the space between content and border?",
+    "choices": [
+      "margin",
+      "padding",
+      "spacing",
+      "border-spacing"
+    ],
+    "correct": "B"
+  }
+]

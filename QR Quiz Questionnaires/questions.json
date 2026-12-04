@@ -1,0 +1,160 @@
+[
+  {
+    "id": "Q01",
+    "question": "Who is known as the Father of Computers?",
+    "answers": [
+      "charles babbage",
+      "babbage"
+    ]
+  },
+  {
+    "id": "Q02",
+    "question": "What is the main brain of a computer?",
+    "answers": [
+      "cpu",
+      "central processing unit"
+    ]
+  },
+  {
+    "id": "Q03",
+    "question": "What computer component is responsible for rendering graphics?",
+    "answers": [
+      "gpu",
+      "graphics processing unit"
+    ]
+  },
+  {
+    "id": "Q04",
+    "question": "What does IBM stand for?",
+    "answers": [
+      "international business machines"
+    ]
+  },
+  {
+    "id": "Q05",
+    "question": "What does HCI stand for?",
+    "answers": [
+      "human computer interaction"
+    ]
+  },
+  {
+    "id": "Q06",
+    "question": "What does MHz measure?",
+    "answers": [
+      "frequency",
+      "processor frequency",
+      "megahertz"
+    ]
+  },
+  {
+    "id": "Q07",
+    "question": "What does HTML stand for?",
+    "answers": [
+      "hypertext markup language"
+    ]
+  },
+  {
+    "id": "Q08",
+    "question": "What was the name of the first general-purpose electronic digital computer?",
+    "answers": [
+      "eniac",
+      "electronic numerical integrator and computer"
+    ]
+  },
+  {
+    "id": "Q09",
+    "question": "What type of memory temporarily stores data while programs are running?",
+    "answers": [
+      "ram",
+      "random access memory"
+    ]
+  },
+  {
+    "id": "Q10",
+    "question": "What does BIOS stand for?",
+    "answers": [
+      "basic input output system",
+      "basic input/output system"
+    ]
+  },
+  {
+    "id": "Q11",
+    "question": "What symbol is used to write a comment in Python?",
+    "answers": [
+      "#",
+      "hash",
+      "hashtag"
+    ]
+  },
+  {
+    "id": "Q12",
+    "question": "What Python function is used to display output?",
+    "answers": [
+      "print",
+      "print()"
+    ]
+  },
+  {
+    "id": "Q13",
+    "question": "What language is used to style and design web pages?",
+    "answers": [
+      "css",
+      "cascading style sheets"
+    ]
+  },
+  {
+    "id": "Q14",
+    "question": "What HTML tag is used to create a hyperlink?",
+    "answers": [
+      "a",
+      "<a>",
+      "anchor",
+      "anchor tag"
+    ]
+  },
+  {
+    "id": "Q15",
+    "question": "Who developed the theoretical concept of the Turing Machine?",
+    "answers": [
+      "alan turing",
+      "turing"
+    ]
+  },
+  {
+    "id": "Q16",
+    "question": "What computer component connects the CPU, RAM, GPU, and other hardware?",
+    "answers": [
+      "motherboard",
+      "mainboard"
+    ]
+  },
+  {
+    "id": "Q17",
+    "question": "What does API stand for?",
+    "answers": [
+      "application programming interface"
+    ]
+  },
+  {
+    "id": "Q18",
+    "question": "In Python, what data type is returned by type(10.5)?",
+    "answers": [
+      "float"
+    ]
+  },
+  {
+    "id": "Q19",
+    "question": "What is the output of print(2 ** 3) in Python?",
+    "answers": [
+      "8",
+      "eight"
+    ]
+  },
+  {
+    "id": "Q20",
+    "question": "What CSS property controls the space between an element's content and border?",
+    "answers": [
+      "padding"
+    ]
+  }
+]

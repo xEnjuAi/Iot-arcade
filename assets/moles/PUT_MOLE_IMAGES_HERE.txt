@@ -1,0 +1,2 @@
+Drop PNG (transparent works best) or JPG pictures here.
+Each mole that pops up uses one of them at random.

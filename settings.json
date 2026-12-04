@@ -1,0 +1,107 @@
+{
+  "general": {
+    "camera_source": 0,
+    "theme": "dark",
+    "hand_control": true,
+    "fullscreen": false,
+    "leaderboard": true,
+    "leaderboard_size": 10,
+    "name_max_len": 12,
+    "pinch_close": 0.4,
+    "pinch_open": 0.5,
+    "cursor_smooth": 0.35,
+    "track_width": 768
+  },
+  "qr": {
+    "folder": "QR Quiz Questionnaires"
+  },
+  "qr_quiz": {
+    "questions": 5,
+    "answer_seconds": 20,
+    "points": 100,
+    "time_bonus": true,
+    "scan_cooldown": 1.0
+  },
+  "scan_answer": {
+    "questions": 5,
+    "question_seconds": 10,
+    "points": 100,
+    "speed_bonus": true,
+    "reveal_seconds": 2.5
+  },
+  "fruit": {
+    "duration": 60,
+    "spawn_start": 1.1,
+    "spawn_min": 0.4,
+    "speed_start": 1.0,
+    "speed_max": 1.5,
+    "bomb_start": 0.08,
+    "bomb_max": 0.28,
+    "points": 10,
+    "combo_bonus": 5,
+    "min_swipe_speed": 14
+  },
+  "mole": {
+    "duration": 45,
+    "rows": 3,
+    "cols": 3,
+    "up_start": 1.5,
+    "up_min": 0.65,
+    "spawn_start": 1.0,
+    "spawn_min": 0.4,
+    "max_moles": 3,
+    "points": 10,
+    "miss_penalty": 0,
+    "images_folder": "assets/moles"
+  },
+  "react": {
+    "rounds": 10,
+    "round_seconds": 2.0,
+    "hold_seconds": 0.3,
+    "points": 100,
+    "speed_bonus": 50,
+    "targets": [
+      "SMILE",
+      "SHOCKED",
+      "ANGRY",
+      "SUS",
+      "OPEN_PALM",
+      "FIST",
+      "THUMBS_UP",
+      "PEACE"
+    ]
+  },
+  "solar": {
+    "orbit_speed": 1.0,
+    "type_speed": 70
+  },
+  "face": {
+    "memes_folder": "assets/memes",
+    "smooth_frames": 6,
+    "show_dots": true
+  },
+  "sande": {
+    "trail_count": 20,
+    "trail_step": 1,
+    "trail_alpha": 0.95,
+    "palette": "edgerunners",
+    "tint": 1.0,
+    "glitch": 1.0,
+    "sensitivity": 1.0
+  },
+  "periodic": {
+    "max_particles": 60
+  },
+  "expression": {
+    "smile_width": 0.07,
+    "smile_lift": 0.035,
+    "frown_lift": 0.03,
+    "open_mouth": 0.22,
+    "brow_down": 0.035,
+    "brow_up_one": 0.06,
+    "jaw_touch": 0.35,
+    "chin_touch": 0.75,
+    "uwu_touch": 0.6,
+    "point_up_far": 1.0
+  }
+}
